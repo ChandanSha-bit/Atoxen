@@ -1,0 +1,810 @@
+[
+  {
+    "name": "water",
+    "aliases": ["aqua", "eau", "h2o"],
+    "cas": "7732-18-5",
+    "safety": "Safe",
+    "description": "Universal solvent used as a base in most products.",
+    "sideEffects": "None known."
+  },
+  {
+    "name": "glycerin",
+    "aliases": ["glycerol", "glycerine"],
+    "cas": "56-81-5",
+    "safety": "Safe",
+    "description": "A natural humectant that attracts moisture to the skin.",
+    "sideEffects": "Rarely causes mild irritation in sensitive individuals."
+  },
+  {
+    "name": "sodium lauryl sulfate",
+    "aliases": ["sls", "sodium dodecyl sulfate"],
+    "cas": "151-21-3",
+    "safety": "Moderate",
+    "description": "A surfactant and cleansing agent used in shampoos and soaps.",
+    "sideEffects": "May cause skin irritation, dryness, or allergic reactions with prolonged use."
+  },
+  {
+    "name": "sodium laureth sulfate",
+    "aliases": ["sles", "sodium lauryl ether sulfate"],
+    "cas": "9004-82-4",
+    "safety": "Moderate",
+    "description": "A milder surfactant derived from SLS, used for foaming.",
+    "sideEffects": "Can cause mild skin irritation in sensitive individuals."
+  },
+  {
+    "name": "paraben",
+    "aliases": ["methylparaben", "propylparaben", "butylparaben", "ethylparaben"],
+    "cas": "94-13-3",
+    "safety": "Harmful",
+    "description": "A preservative used to extend shelf life of cosmetics and food.",
+    "sideEffects": "Linked to hormonal disruption; may mimic estrogen and affect reproductive health."
+  },
+  {
+    "name": "methylparaben",
+    "aliases": [],
+    "cas": "99-76-3",
+    "safety": "Harmful",
+    "description": "A common paraben preservative found in cosmetics and personal care products.",
+    "sideEffects": "Potential endocrine disruptor; linked to hormonal imbalance."
+  },
+  {
+    "name": "propylparaben",
+    "aliases": [],
+    "cas": "94-13-3",
+    "safety": "Harmful",
+    "description": "A paraben preservative used in cosmetics and food products.",
+    "sideEffects": "May disrupt hormone function; classified as an endocrine disruptor."
+  },
+  {
+    "name": "formaldehyde",
+    "aliases": ["formalin", "methanal"],
+    "cas": "50-00-0",
+    "safety": "Harmful",
+    "description": "A preservative and disinfectant used in some cosmetics and building materials.",
+    "sideEffects": "Known carcinogen; causes skin irritation, respiratory issues, and allergic reactions."
+  },
+  {
+    "name": "fragrance",
+    "aliases": ["parfum", "perfume", "aroma"],
+    "cas": "",
+    "safety": "Moderate",
+    "description": "A blend of synthetic or natural scent compounds.",
+    "sideEffects": "Can trigger allergies, skin irritation, or respiratory issues in sensitive individuals."
+  },
+  {
+    "name": "titanium dioxide",
+    "aliases": ["ci 77891", "tio2"],
+    "cas": "13463-67-7",
+    "safety": "Safe",
+    "description": "A mineral UV filter and whitening agent used in sunscreens and cosmetics.",
+    "sideEffects": "Generally safe topically; inhalation of nano-particles may pose risks."
+  },
+  {
+    "name": "zinc oxide",
+    "aliases": ["zno", "ci 77947"],
+    "cas": "1314-13-2",
+    "safety": "Safe",
+    "description": "A mineral sunscreen agent with anti-inflammatory properties.",
+    "sideEffects": "Minimal; may cause mild skin irritation in rare cases."
+  },
+  {
+    "name": "retinol",
+    "aliases": ["vitamin a", "retinyl palmitate", "retinoic acid"],
+    "cas": "68-26-8",
+    "safety": "Moderate",
+    "description": "A form of Vitamin A used in anti-aging skincare products.",
+    "sideEffects": "Can cause skin dryness, peeling, and increased sun sensitivity."
+  },
+  {
+    "name": "niacinamide",
+    "aliases": ["nicotinamide", "vitamin b3"],
+    "cas": "98-92-0",
+    "safety": "Safe",
+    "description": "A form of Vitamin B3 that brightens skin and reduces inflammation.",
+    "sideEffects": "Rarely causes flushing or mild irritation at high concentrations."
+  },
+  {
+    "name": "hyaluronic acid",
+    "aliases": ["sodium hyaluronate", "hyaluronan"],
+    "cas": "9004-61-9",
+    "safety": "Safe",
+    "description": "A powerful humectant that retains moisture in the skin.",
+    "sideEffects": "Generally well-tolerated; very rare allergic reactions."
+  },
+  {
+    "name": "salicylic acid",
+    "aliases": ["bha", "beta hydroxy acid"],
+    "cas": "69-72-7",
+    "safety": "Moderate",
+    "description": "A beta-hydroxy acid used to treat acne and exfoliate skin.",
+    "sideEffects": "May cause dryness, peeling, and irritation; avoid during pregnancy."
+  },
+  {
+    "name": "benzoyl peroxide",
+    "aliases": [],
+    "cas": "94-36-0",
+    "safety": "Moderate",
+    "description": "An antibacterial agent used to treat acne.",
+    "sideEffects": "Can cause dryness, redness, and bleaching of fabrics."
+  },
+  {
+    "name": "triclosan",
+    "aliases": [],
+    "cas": "3380-34-5",
+    "safety": "Harmful",
+    "description": "An antimicrobial agent formerly used in soaps and toothpastes.",
+    "sideEffects": "Linked to antibiotic resistance and hormonal disruption; banned in many countries."
+  },
+  {
+    "name": "phthalate",
+    "aliases": ["dibutyl phthalate", "dbp", "diethyl phthalate", "dep"],
+    "cas": "84-74-2",
+    "safety": "Harmful",
+    "description": "Plasticizers used in nail polish and fragrances.",
+    "sideEffects": "Endocrine disruptors linked to reproductive and developmental issues."
+  },
+  {
+    "name": "lead",
+    "aliases": ["lead acetate", "lead sulfate"],
+    "cas": "7439-92-1",
+    "safety": "Harmful",
+    "description": "A heavy metal sometimes found as a contaminant in cosmetics.",
+    "sideEffects": "Highly toxic; causes neurological damage, developmental issues, and organ damage."
+  },
+  {
+    "name": "mercury",
+    "aliases": ["mercurous chloride", "calomel", "thimerosal"],
+    "cas": "7439-97-6",
+    "safety": "Harmful",
+    "description": "A heavy metal used in some skin-lightening products.",
+    "sideEffects": "Highly toxic; causes kidney damage, neurological issues, and skin problems."
+  },
+  {
+    "name": "aloe vera",
+    "aliases": ["aloe barbadensis", "aloe extract"],
+    "cas": "85507-69-3",
+    "safety": "Safe",
+    "description": "A natural plant extract with soothing and moisturizing properties.",
+    "sideEffects": "Rarely causes allergic reactions in individuals sensitive to plants in the Liliaceae family."
+  },
+  {
+    "name": "vitamin c",
+    "aliases": ["ascorbic acid", "l-ascorbic acid", "sodium ascorbyl phosphate"],
+    "cas": "50-81-7",
+    "safety": "Safe",
+    "description": "An antioxidant that brightens skin and boosts collagen production.",
+    "sideEffects": "May cause mild irritation or tingling at high concentrations."
+  },
+  {
+    "name": "vitamin e",
+    "aliases": ["tocopherol", "tocopheryl acetate"],
+    "cas": "59-02-9",
+    "safety": "Safe",
+    "description": "An antioxidant that protects skin from oxidative damage.",
+    "sideEffects": "Rarely causes contact dermatitis in sensitive individuals."
+  },
+  {
+    "name": "caffeine",
+    "aliases": [],
+    "cas": "58-08-2",
+    "safety": "Safe",
+    "description": "A stimulant used in eye creams and anti-cellulite products.",
+    "sideEffects": "Minimal topical side effects; may cause mild irritation."
+  },
+  {
+    "name": "alcohol",
+    "aliases": ["ethanol", "isopropyl alcohol", "sd alcohol", "denatured alcohol"],
+    "cas": "64-17-5",
+    "safety": "Moderate",
+    "description": "Used as a solvent, preservative, and astringent in cosmetics.",
+    "sideEffects": "Can cause dryness, irritation, and disrupt the skin barrier with frequent use."
+  },
+  {
+    "name": "mineral oil",
+    "aliases": ["paraffinum liquidum", "petrolatum", "petroleum jelly"],
+    "cas": "8042-47-5",
+    "safety": "Moderate",
+    "description": "A petroleum-derived emollient used to lock in moisture.",
+    "sideEffects": "May clog pores; refined grades are generally safe but comedogenic for some."
+  },
+  {
+    "name": "coal tar",
+    "aliases": ["coal tar extract", "coal tar solution"],
+    "cas": "8007-45-2",
+    "safety": "Harmful",
+    "description": "A byproduct of coal processing used in dandruff and psoriasis treatments.",
+    "sideEffects": "Potential carcinogen; causes skin irritation and photosensitivity."
+  },
+  {
+    "name": "hydroquinone",
+    "aliases": [],
+    "cas": "123-31-9",
+    "safety": "Harmful",
+    "description": "A skin-lightening agent that inhibits melanin production.",
+    "sideEffects": "Linked to ochronosis (skin darkening), potential carcinogen; banned in several countries."
+  },
+  {
+    "name": "phenoxyethanol",
+    "aliases": [],
+    "cas": "122-99-6",
+    "safety": "Moderate",
+    "description": "A preservative used as an alternative to parabens.",
+    "sideEffects": "May cause skin irritation and allergic reactions; toxic to infants in high doses."
+  },
+  {
+    "name": "citric acid",
+    "aliases": [],
+    "cas": "77-92-9",
+    "safety": "Safe",
+    "description": "A natural acid used as a pH adjuster and preservative.",
+    "sideEffects": "May cause mild irritation at high concentrations."
+  },
+  {
+    "name": "lactic acid",
+    "aliases": ["aha", "alpha hydroxy acid"],
+    "cas": "50-21-5",
+    "safety": "Moderate",
+    "description": "An alpha-hydroxy acid used for exfoliation and brightening.",
+    "sideEffects": "Can cause stinging, redness, and increased sun sensitivity."
+  },
+  {
+    "name": "kojic acid",
+    "aliases": [],
+    "cas": "501-30-4",
+    "safety": "Moderate",
+    "description": "A skin-lightening agent derived from fungi.",
+    "sideEffects": "May cause contact dermatitis and skin sensitivity."
+  },
+  {
+    "name": "argan oil",
+    "aliases": ["argania spinosa kernel oil"],
+    "cas": "223747-87-3",
+    "safety": "Safe",
+    "description": "A nourishing plant oil rich in fatty acids and antioxidants.",
+    "sideEffects": "Rarely causes allergic reactions."
+  },
+  {
+    "name": "jojoba oil",
+    "aliases": ["simmondsia chinensis seed oil"],
+    "cas": "61789-91-1",
+    "safety": "Safe",
+    "description": "A liquid wax that closely mimics skin's natural sebum.",
+    "sideEffects": "Generally well-tolerated; very rare allergic reactions."
+  },
+  {
+    "name": "shea butter",
+    "aliases": ["butyrospermum parkii butter"],
+    "cas": "194043-92-0",
+    "safety": "Safe",
+    "description": "A rich plant butter used for deep moisturization.",
+    "sideEffects": "Rarely causes allergic reactions in individuals with tree nut allergies."
+  },
+  {
+    "name": "dimethicone",
+    "aliases": ["polydimethylsiloxane", "silicone"],
+    "cas": "9006-65-9",
+    "safety": "Safe",
+    "description": "A silicone-based polymer used as a skin protectant and emollient.",
+    "sideEffects": "Generally safe; may clog pores in acne-prone individuals."
+  },
+  {
+    "name": "talc",
+    "aliases": ["talcum"],
+    "cas": "14807-96-6",
+    "safety": "Moderate",
+    "description": "A mineral used as a filler and absorbent in cosmetics.",
+    "sideEffects": "Inhalation risk; some talc may be contaminated with asbestos."
+  },
+  {
+    "name": "benzophenone",
+    "aliases": ["oxybenzone", "benzophenone-3"],
+    "cas": "119-61-9",
+    "safety": "Harmful",
+    "description": "A UV filter used in sunscreens.",
+    "sideEffects": "Potential endocrine disruptor; linked to coral reef damage; may cause allergic reactions."
+  },
+  {
+    "name": "propylene glycol",
+    "aliases": ["pg"],
+    "cas": "57-55-6",
+    "safety": "Moderate",
+    "description": "A humectant and solvent used in many cosmetic formulations.",
+    "sideEffects": "May cause skin irritation and allergic reactions in sensitive individuals."
+  },
+  {
+    "name": "butylene glycol",
+    "aliases": ["bg", "1,3-butanediol"],
+    "cas": "107-88-0",
+    "safety": "Safe",
+    "description": "A humectant and solvent that helps ingredients penetrate the skin.",
+    "sideEffects": "Generally well-tolerated; very rare irritation."
+  },
+  {
+    "name": "carbomer",
+    "aliases": ["carbopol", "polyacrylic acid"],
+    "cas": "9003-01-4",
+    "safety": "Safe",
+    "description": "A thickening agent used to create gel textures in cosmetics.",
+    "sideEffects": "Rarely causes mild irritation."
+  },
+  {
+    "name": "xanthan gum",
+    "aliases": [],
+    "cas": "11138-66-2",
+    "safety": "Safe",
+    "description": "A natural polysaccharide used as a thickener and stabilizer.",
+    "sideEffects": "Generally safe; may cause digestive issues if ingested in large amounts."
+  },
+  {
+    "name": "sodium benzoate",
+    "aliases": [],
+    "cas": "532-32-1",
+    "safety": "Moderate",
+    "description": "A preservative used in food and cosmetics.",
+    "sideEffects": "May form benzene (a carcinogen) when combined with vitamin C; can cause hyperactivity in children."
+  },
+  {
+    "name": "potassium sorbate",
+    "aliases": [],
+    "cas": "24634-61-5",
+    "safety": "Safe",
+    "description": "A mild preservative used in food and cosmetics.",
+    "sideEffects": "Rarely causes mild skin irritation."
+  },
+  {
+    "name": "bha",
+    "aliases": ["butylated hydroxyanisole"],
+    "cas": "25013-16-5",
+    "safety": "Harmful",
+    "description": "A synthetic antioxidant preservative used in food and cosmetics.",
+    "sideEffects": "Potential carcinogen and endocrine disruptor; listed as a possible human carcinogen."
+  },
+  {
+    "name": "bht",
+    "aliases": ["butylated hydroxytoluene"],
+    "cas": "128-37-0",
+    "safety": "Moderate",
+    "description": "A synthetic antioxidant preservative used in food and cosmetics.",
+    "sideEffects": "May cause skin irritation; some studies suggest potential carcinogenic effects."
+  },
+  {
+    "name": "artificial color",
+    "aliases": ["fd&c", "d&c", "red 40", "yellow 5", "blue 1", "tartrazine"],
+    "cas": "",
+    "safety": "Moderate",
+    "description": "Synthetic dyes used to add color to food and cosmetics.",
+    "sideEffects": "May cause allergic reactions and hyperactivity in sensitive individuals."
+  },
+  {
+    "name": "high fructose corn syrup",
+    "aliases": ["hfcs", "corn syrup", "glucose-fructose syrup"],
+    "cas": "8029-43-4",
+    "safety": "Harmful",
+    "description": "A sweetener derived from corn starch used in processed foods.",
+    "sideEffects": "Linked to obesity, diabetes, metabolic syndrome, and liver disease."
+  },
+  {
+    "name": "aspartame",
+    "aliases": ["nutrasweet", "equal", "e951"],
+    "cas": "22839-47-0",
+    "safety": "Moderate",
+    "description": "An artificial sweetener used as a sugar substitute.",
+    "sideEffects": "May cause headaches in sensitive individuals; controversial regarding long-term safety."
+  },
+  {
+    "name": "monosodium glutamate",
+    "aliases": ["msg", "e621", "glutamate"],
+    "cas": "142-47-2",
+    "safety": "Moderate",
+    "description": "A flavor enhancer used in processed foods.",
+    "sideEffects": "May cause headaches, flushing, and sweating in sensitive individuals (MSG symptom complex)."
+  },
+  {
+    "name": "trans fat",
+    "aliases": ["partially hydrogenated oil", "hydrogenated vegetable oil"],
+    "cas": "",
+    "safety": "Harmful",
+    "description": "Artificially produced fats created through hydrogenation of vegetable oils.",
+    "sideEffects": "Increases bad cholesterol, decreases good cholesterol; major risk factor for heart disease."
+  },
+  {
+    "name": "sodium hyaluronate",
+    "aliases": ["hyaluronate sodium", "ha salt"],
+    "cas": "9067-32-7",
+    "safety": "Safe",
+    "description": "The sodium salt form of hyaluronic acid, used as a deep-penetrating humectant in skincare.",
+    "sideEffects": "Extremely well-tolerated; no known side effects for topical use."
+  },
+  {
+    "name": "methylisothiazolinone",
+    "aliases": ["mi", "mit", "methylisothiazoline"],
+    "cas": "2682-20-4",
+    "safety": "Harmful",
+    "description": "A synthetic preservative used in cosmetics and personal care products.",
+    "sideEffects": "Strong skin sensitizer; linked to allergic contact dermatitis and neurotoxicity at high concentrations."
+  },
+  {
+    "name": "cocamidopropyl betaine",
+    "aliases": ["capb", "cocamidopropyl dimethyl glycine"],
+    "cas": "61789-40-0",
+    "safety": "Safe",
+    "description": "A mild amphoteric surfactant derived from coconut oil, used in shampoos and cleansers.",
+    "sideEffects": "May cause contact dermatitis in sensitive individuals; generally well-tolerated."
+  },
+  {
+    "name": "cetyl alcohol",
+    "aliases": ["1-hexadecanol", "palmityl alcohol"],
+    "cas": "36653-82-4",
+    "safety": "Safe",
+    "description": "A fatty alcohol used as an emollient, emulsifier, and thickener in cosmetics.",
+    "sideEffects": "Rarely causes mild irritation; generally considered non-comedogenic."
+  },
+  {
+    "name": "stearic acid",
+    "aliases": ["octadecanoic acid"],
+    "cas": "57-11-4",
+    "safety": "Safe",
+    "description": "A saturated fatty acid used as an emulsifier and thickener in cosmetics.",
+    "sideEffects": "Generally well-tolerated; may be comedogenic for some individuals."
+  },
+  {
+    "name": "tocopheryl acetate",
+    "aliases": ["vitamin e acetate", "alpha-tocopheryl acetate"],
+    "cas": "58-95-7",
+    "safety": "Safe",
+    "description": "A stable ester form of Vitamin E used as an antioxidant in cosmetics.",
+    "sideEffects": "Rarely causes contact dermatitis; generally safe for topical use."
+  },
+  {
+    "name": "ascorbic acid",
+    "aliases": ["l-ascorbic acid", "vitamin c"],
+    "cas": "50-81-7",
+    "safety": "Safe",
+    "description": "Pure Vitamin C, a potent antioxidant used for brightening and collagen synthesis.",
+    "sideEffects": "May cause stinging or irritation at high concentrations; can oxidize quickly."
+  },
+  {
+    "name": "panthenol",
+    "aliases": ["provitamin b5", "dexpanthenol", "d-panthenol"],
+    "cas": "81-13-0",
+    "safety": "Safe",
+    "description": "A provitamin of B5 that moisturizes, soothes, and promotes skin healing.",
+    "sideEffects": "Extremely well-tolerated; very rare allergic reactions."
+  },
+  {
+    "name": "allantoin",
+    "aliases": ["5-ureidohydantoin", "glyoxyldiureide"],
+    "cas": "97-59-6",
+    "safety": "Safe",
+    "description": "A soothing and healing agent that promotes cell regeneration and softens skin.",
+    "sideEffects": "Extremely well-tolerated; no known significant side effects."
+  },
+  {
+    "name": "ethylhexylglycerin",
+    "aliases": ["octylglycerin"],
+    "cas": "70445-33-9",
+    "safety": "Safe",
+    "description": "A multifunctional ingredient used as a preservative booster, skin conditioner, and humectant.",
+    "sideEffects": "Generally well-tolerated; may cause mild irritation in very sensitive individuals."
+  },
+  {
+    "name": "caprylyl glycol",
+    "aliases": ["1,2-octanediol"],
+    "cas": "1117-86-8",
+    "safety": "Safe",
+    "description": "A skin conditioning agent and preservative booster derived from caprylic acid.",
+    "sideEffects": "Generally safe; may cause mild irritation at high concentrations."
+  },
+  {
+    "name": "disodium edta",
+    "aliases": ["edta", "disodium ethylenediaminetetraacetate"],
+    "cas": "139-33-3",
+    "safety": "Moderate",
+    "description": "A chelating agent used to improve stability and preserve cosmetic formulations.",
+    "sideEffects": "May cause skin irritation; concerns about environmental persistence and bioaccumulation."
+  },
+  {
+    "name": "triethanolamine",
+    "aliases": ["tea", "trolamine"],
+    "cas": "102-71-6",
+    "safety": "Moderate",
+    "description": "A pH adjuster and emulsifier used in cosmetics and personal care products.",
+    "sideEffects": "May cause skin irritation and allergic reactions; potential nitrosamine formation concerns."
+  },
+  {
+    "name": "hydroxyethylcellulose",
+    "aliases": ["hec", "cellulose hydroxyethyl ether"],
+    "cas": "9004-62-0",
+    "safety": "Safe",
+    "description": "A plant-derived thickener and film-forming agent used in cosmetics.",
+    "sideEffects": "Generally well-tolerated; no known significant side effects."
+  },
+  {
+    "name": "polysorbate 20",
+    "aliases": ["tween 20", "polyoxyethylene sorbitan monolaurate"],
+    "cas": "9005-64-5",
+    "safety": "Safe",
+    "description": "A mild emulsifier and solubilizer derived from sorbitol, used in cosmetics.",
+    "sideEffects": "Generally safe; may cause mild irritation in sensitive individuals."
+  },
+  {
+    "name": "polysorbate 80",
+    "aliases": ["tween 80", "polyoxyethylene sorbitan monooleate"],
+    "cas": "9005-65-6",
+    "safety": "Moderate",
+    "description": "An emulsifier and solubilizer used in cosmetics and food products.",
+    "sideEffects": "May cause skin irritation; concerns about potential contamination with ethylene oxide."
+  },
+  {
+    "name": "cetearyl alcohol",
+    "aliases": ["cetostearyl alcohol", "emulsifying wax"],
+    "cas": "67762-27-0",
+    "safety": "Safe",
+    "description": "A blend of cetyl and stearyl alcohols used as an emulsifier and emollient.",
+    "sideEffects": "Generally well-tolerated; rarely causes mild irritation."
+  },
+  {
+    "name": "ceteareth-20",
+    "aliases": ["cetearyl alcohol ethoxylate"],
+    "cas": "68439-49-6",
+    "safety": "Safe",
+    "description": "An emulsifier derived from cetearyl alcohol used to stabilize oil-in-water emulsions.",
+    "sideEffects": "Generally safe; may cause mild irritation in sensitive individuals."
+  },
+  {
+    "name": "isopropyl myristate",
+    "aliases": ["ipm"],
+    "cas": "110-27-0",
+    "safety": "Moderate",
+    "description": "A synthetic emollient and skin penetration enhancer used in cosmetics.",
+    "sideEffects": "Can be comedogenic; may cause acne breakouts in prone individuals."
+  },
+  {
+    "name": "cyclomethicone",
+    "aliases": ["cyclic silicone", "cyclosiloxane"],
+    "cas": "69430-24-6",
+    "safety": "Moderate",
+    "description": "A volatile silicone used as a carrier and skin conditioner in cosmetics.",
+    "sideEffects": "Environmental persistence concerns; may cause mild irritation; potential endocrine disruption."
+  },
+  {
+    "name": "cyclopentasiloxane",
+    "aliases": ["d5", "decamethylcyclopentasiloxane"],
+    "cas": "541-02-6",
+    "safety": "Moderate",
+    "description": "A cyclic silicone used as a lightweight emollient and carrier in hair and skin products.",
+    "sideEffects": "Potential endocrine disruptor; environmental persistence concerns; restricted in some regions."
+  },
+  {
+    "name": "sodium pca",
+    "aliases": ["sodium pyrrolidone carboxylate", "sodium pyroglutamate"],
+    "cas": "28874-51-3",
+    "safety": "Safe",
+    "description": "A natural humectant found in skin that helps maintain moisture balance.",
+    "sideEffects": "Extremely well-tolerated; no known significant side effects."
+  },
+  {
+    "name": "urea",
+    "aliases": ["carbamide"],
+    "cas": "57-13-6",
+    "safety": "Safe",
+    "description": "A natural moisturizing factor that hydrates and exfoliates skin at higher concentrations.",
+    "sideEffects": "May cause stinging on broken skin; high concentrations can cause mild irritation."
+  },
+  {
+    "name": "glycolic acid",
+    "aliases": ["hydroxyacetic acid", "aha"],
+    "cas": "79-14-1",
+    "safety": "Moderate",
+    "description": "The smallest alpha-hydroxy acid, used for chemical exfoliation and skin renewal.",
+    "sideEffects": "Can cause stinging, redness, and increased sun sensitivity; avoid during pregnancy at high concentrations."
+  },
+  {
+    "name": "azelaic acid",
+    "aliases": ["nonanedioic acid"],
+    "cas": "123-99-9",
+    "safety": "Moderate",
+    "description": "A dicarboxylic acid used to treat acne, rosacea, and hyperpigmentation.",
+    "sideEffects": "May cause mild stinging, itching, or dryness; generally well-tolerated."
+  },
+  {
+    "name": "resveratrol",
+    "aliases": ["trans-resveratrol", "3,5,4'-trihydroxystilbene"],
+    "cas": "501-36-0",
+    "safety": "Safe",
+    "description": "A polyphenol antioxidant found in grapes and berries, used in anti-aging skincare.",
+    "sideEffects": "Generally well-tolerated topically; very rare allergic reactions."
+  },
+  {
+    "name": "bakuchiol",
+    "aliases": ["babchi oil extract"],
+    "cas": "10309-37-2",
+    "safety": "Safe",
+    "description": "A plant-derived retinol alternative from Psoralea corylifolia seeds with anti-aging properties.",
+    "sideEffects": "Generally well-tolerated; very rare mild irritation."
+  },
+  {
+    "name": "ceramide np",
+    "aliases": ["ceramide 3", "n-stearoyl phytosphingosine"],
+    "cas": "100403-19-8",
+    "safety": "Safe",
+    "description": "A skin-identical lipid that helps restore and maintain the skin barrier.",
+    "sideEffects": "Extremely well-tolerated; no known significant side effects."
+  },
+  {
+    "name": "squalane",
+    "aliases": ["perhydrosqualene"],
+    "cas": "111-01-3",
+    "safety": "Safe",
+    "description": "A stable, hydrogenated form of squalene used as a lightweight emollient.",
+    "sideEffects": "Extremely well-tolerated; non-comedogenic; suitable for all skin types."
+  },
+  {
+    "name": "rosehip oil",
+    "aliases": ["rosa canina fruit oil", "rosa rubiginosa seed oil"],
+    "cas": "84603-93-0",
+    "safety": "Safe",
+    "description": "A plant oil rich in essential fatty acids and vitamin A, used for skin regeneration.",
+    "sideEffects": "May cause breakouts in acne-prone individuals; rarely causes allergic reactions."
+  },
+  {
+    "name": "tea tree oil",
+    "aliases": ["melaleuca alternifolia leaf oil", "melaleuca oil"],
+    "cas": "68647-73-4",
+    "safety": "Moderate",
+    "description": "An essential oil with antimicrobial and anti-inflammatory properties used in skincare.",
+    "sideEffects": "Can cause skin irritation, dryness, and allergic reactions; toxic if ingested."
+  },
+  {
+    "name": "peppermint oil",
+    "aliases": ["mentha piperita oil"],
+    "cas": "8006-90-4",
+    "safety": "Moderate",
+    "description": "An essential oil used for its cooling sensation and antimicrobial properties.",
+    "sideEffects": "Can cause skin irritation and sensitization; avoid near eyes and on infants."
+  },
+  {
+    "name": "lavender oil",
+    "aliases": ["lavandula angustifolia oil", "lavandula officinalis oil"],
+    "cas": "8000-28-0",
+    "safety": "Safe",
+    "description": "An essential oil with calming, anti-inflammatory, and antimicrobial properties.",
+    "sideEffects": "May cause allergic reactions in sensitive individuals; potential endocrine disruption concerns."
+  },
+  {
+    "name": "eucalyptus oil",
+    "aliases": ["eucalyptus globulus leaf oil"],
+    "cas": "8000-48-4",
+    "safety": "Moderate",
+    "description": "An essential oil with antimicrobial and decongestant properties.",
+    "sideEffects": "Can cause skin irritation; toxic if ingested; avoid use on children under 2."
+  },
+  {
+    "name": "clove oil",
+    "aliases": ["syzygium aromaticum oil", "eugenia caryophyllus oil"],
+    "cas": "8000-34-8",
+    "safety": "Moderate",
+    "description": "An essential oil with strong antimicrobial and analgesic properties.",
+    "sideEffects": "Can cause significant skin irritation and sensitization; must be diluted before use."
+  },
+  {
+    "name": "camphor",
+    "aliases": ["2-bornanone", "camphor usp"],
+    "cas": "76-22-2",
+    "safety": "Harmful",
+    "description": "A waxy substance used in topical analgesics and some cosmetics.",
+    "sideEffects": "Toxic if ingested; can cause seizures in children; skin irritation and sensitization."
+  },
+  {
+    "name": "menthol",
+    "aliases": ["l-menthol", "peppermint camphor"],
+    "cas": "89-78-1",
+    "safety": "Moderate",
+    "description": "A compound derived from mint oils that produces a cooling sensation on skin.",
+    "sideEffects": "Can cause skin irritation and sensitization; avoid near eyes and on infants."
+  },
+  {
+    "name": "salicylate",
+    "aliases": ["salicylic acid salt", "methyl salicylate"],
+    "cas": "69-72-7",
+    "safety": "Moderate",
+    "description": "Salts and esters of salicylic acid used in topical analgesics and cosmetics.",
+    "sideEffects": "May cause skin irritation; systemic absorption possible; avoid during pregnancy."
+  },
+  {
+    "name": "oxybenzone",
+    "aliases": ["benzophenone-3", "2-hydroxy-4-methoxybenzophenone"],
+    "cas": "131-57-7",
+    "safety": "Harmful",
+    "description": "A chemical UV filter used in sunscreens to absorb UVA and UVB radiation.",
+    "sideEffects": "Potential endocrine disruptor; causes coral reef damage; may cause allergic reactions."
+  },
+  {
+    "name": "avobenzone",
+    "aliases": ["butyl methoxydibenzoylmethane", "parsol 1789"],
+    "cas": "70356-09-1",
+    "safety": "Moderate",
+    "description": "A chemical UV filter that absorbs UVA radiation in sunscreens.",
+    "sideEffects": "May cause skin irritation and allergic reactions; photodegrades without stabilizers."
+  },
+  {
+    "name": "octinoxate",
+    "aliases": ["octyl methoxycinnamate", "ethylhexyl methoxycinnamate"],
+    "cas": "5466-77-3",
+    "safety": "Moderate",
+    "description": "A chemical UV filter that absorbs UVB radiation, widely used in sunscreens.",
+    "sideEffects": "Potential endocrine disruptor; may cause allergic reactions; harmful to coral reefs."
+  },
+  {
+    "name": "ferulic acid",
+    "aliases": ["4-hydroxy-3-methoxycinnamic acid"],
+    "cas": "1135-24-6",
+    "safety": "Safe",
+    "description": "A plant-derived antioxidant that enhances the stability and efficacy of vitamins C and E.",
+    "sideEffects": "Generally well-tolerated; very rare mild irritation."
+  },
+  {
+    "name": "coenzyme q10",
+    "aliases": ["ubiquinone", "coq10"],
+    "cas": "303-98-0",
+    "safety": "Safe",
+    "description": "A naturally occurring antioxidant that supports cellular energy production and skin repair.",
+    "sideEffects": "Generally well-tolerated; very rare allergic reactions."
+  },
+  {
+    "name": "retinyl palmitate",
+    "aliases": ["vitamin a palmitate"],
+    "cas": "79-81-2",
+    "safety": "Moderate",
+    "description": "An ester of retinol and palmitic acid used as a milder form of vitamin A in cosmetics.",
+    "sideEffects": "May cause skin irritation and increased sun sensitivity; concerns about photocarcinogenicity."
+  },
+  {
+    "name": "copper peptide",
+    "aliases": ["ghk-cu", "copper tripeptide-1"],
+    "cas": "89030-95-5",
+    "safety": "Safe",
+    "description": "A naturally occurring copper complex that promotes wound healing and collagen synthesis.",
+    "sideEffects": "Generally well-tolerated; may cause mild irritation at high concentrations."
+  },
+  {
+    "name": "adenosine",
+    "aliases": ["9-beta-d-ribofuranosyladenine"],
+    "cas": "58-61-7",
+    "safety": "Safe",
+    "description": "A naturally occurring nucleoside used in anti-aging skincare for its smoothing properties.",
+    "sideEffects": "Extremely well-tolerated; no known significant side effects."
+  },
+  {
+    "name": "beta-glucan",
+    "aliases": ["oat beta-glucan", "yeast beta-glucan"],
+    "cas": "9041-22-9",
+    "safety": "Safe",
+    "description": "A polysaccharide derived from oats or yeast that soothes, hydrates, and boosts immunity.",
+    "sideEffects": "Extremely well-tolerated; no known significant side effects."
+  },
+  {
+    "name": "tranexamic acid",
+    "aliases": ["txa", "trans-4-aminomethylcyclohexane-1-carboxylic acid"],
+    "cas": "1197-18-8",
+    "safety": "Safe",
+    "description": "A synthetic amino acid derivative used to treat hyperpigmentation and melasma.",
+    "sideEffects": "Generally well-tolerated topically; may cause mild irritation."
+  },
+  {
+    "name": "mandelic acid",
+    "aliases": ["phenylglycolic acid", "alpha-hydroxyphenylacetic acid"],
+    "cas": "90-64-2",
+    "safety": "Moderate",
+    "description": "An alpha-hydroxy acid derived from bitter almonds used for gentle exfoliation.",
+    "sideEffects": "May cause mild stinging and increased sun sensitivity; generally gentler than glycolic acid."
+  },
+  {
+    "name": "polyglutamic acid",
+    "aliases": ["pga", "gamma-polyglutamic acid"],
+    "cas": "25513-46-6",
+    "safety": "Safe",
+    "description": "A fermentation-derived humectant with superior moisture-retention capacity compared to hyaluronic acid.",
+    "sideEffects": "Extremely well-tolerated; no known significant side effects."
+  }
+]
